@@ -1,0 +1,2 @@
+# sheacinama.
+kurd project
